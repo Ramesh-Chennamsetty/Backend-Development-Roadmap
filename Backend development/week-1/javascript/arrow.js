@@ -13,5 +13,14 @@
 
 // With out parameters
 
-const greet=()=> "hello";
-console.log(greet());
+// const greet=()=> "hello";
+// console.log(greet());
+
+// setTimeout(() =>{
+//     console.log("Hello world");
+// }, 2000);
+
+// setInterval(()=>{
+//     console.log("Hello World");
+// },3000);
+
